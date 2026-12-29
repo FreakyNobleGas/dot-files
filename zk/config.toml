@@ -67,6 +67,12 @@ paths = ["meetings"]
 [group.meetings.note]
 template = "meetings.md"
 
+[group.learning]
+paths = ["learning"]
+
+[group.learning.note]
+template = "learning.md"
+
 # You can override global settings from [note] and [extra] for a particular
 # group of notes by declaring a [group."<name>"] section.
 #

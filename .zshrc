@@ -25,3 +25,6 @@ eval "$(rbenv init - zsh)"
 # Starship Documentation:
 # https://starship.rs/
 eval "$(starship init zsh)"
+
+# Unity CLI
+if [ -f "/Users/freakynoblegas/.unity/env" ]; then . "/Users/freakynoblegas/.unity/env"; fi
